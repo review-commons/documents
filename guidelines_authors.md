@@ -64,7 +64,7 @@ __*Review Commons* reserves the right to reject manuscripts at any point if ethi
 
 # The peer-review process
 
-1. For manuscripts that are suitable for peer review (see criteria above), the Managing Editor assigns a Reviewing Scientific Editor from the EMBO Press team based on topic and expertise. The Reviewing Editor is in charge of inviting reviewers and evaluating the quality of the reports.
+1. For manuscripts that are suitable for peer review (see criteria above), the Managing Editor assigns a Reviewing Scientific Editor from the EMBO Press team based on topic and expertise. The Reviewing Editor is in charge of inviting reviewers and evaluating the quality of the reports. Authors may recommend a Reviewing Scientific Editor at the time of manuscript submission (note: the Reviewing Editor does not make editorial decisions). 
 2. Referee selection is based on a balance of factors, including expertise, scientific reputation, and our previous experience with the referee. We will strive for a balance of seniory, gender and geographical location. Where authors have asked us to exclude specific referees, we comply with their request. Referee recommendations may be made, but are not essential and will be taken into account at the editor’s discretion.
 3. Referee reports will remain anonymous unless the referees sign the reports. Referee reports will be posted alongside the published article and/or preprint (‘Transparent Peer Review’).
 4. Before the referee reports are sent to authors, they will be circulated in anonymized form to all referees such that referees can cross-comment on each other's analysis. The resulting comments, if any, will be included in the reports forwarded to the authors and to the selected target journal. _Review Commons_ does not allow 'confidential comments to the editor'.
@@ -106,6 +106,8 @@ A decision on the appeal will be made by the editors of Review Commons, in consu
 # Submitting to an affiliate journal
 
 Upon receipt of the reviews, authors can transfer their manuscript, the reviews and their response to one of the 17 journals affiliated with _Review Commons_. The transfer is triggered by authors directly from the _Review Commons_ editorial system. 
+
+Authors are requested to add a short acknowledgment statement to the manuscript text indicating that peer review was conducted by Review Commons: “This manuscript was peer-reviewed by Review Commons”.
 
 Authors  have a recommended four weeks to prepare an initial response to reviewers in the form of a revision plan (see link to template below), as well as a preliminary revision of the manuscript. This short period of time is intended to provide authors with the possibility to address presentation issues and other minor revisions. 
 
